@@ -1,0 +1,219 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01//EN" "http://www.w3.org/TR/html4/strict.dtd">
+<html>
+<head>
+  <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+  <meta http-equiv="Content-Style-Type" content="text/css">
+  <title></title>
+  <meta name="Generator" content="Cocoa HTML Writer">
+  <meta name="CocoaVersion" content="2575.6">
+  <style type="text/css">
+    p.p1 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px Helvetica}
+    p.p2 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px Helvetica; min-height: 14.0px}
+  </style>
+</head>
+<body>
+<p class="p1">&lt;!DOCTYPE html&gt;</p>
+<p class="p1">&lt;html lang="ko"&gt;</p>
+<p class="p1">&lt;head&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;meta charset="UTF-8"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;meta name="viewport" content="width=device-width, initial-scale=1.0"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;title&gt;🎟️ 스크래치 복권&lt;/title&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;style&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>body {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>font-family: '맑은 고딕', sans-serif;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>background: linear-gradient(#ffecd2, #fcb69f);</p>
+<p class="p1"><span class="Apple-converted-space">            </span>text-align: center;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>margin: 0;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>padding: 20px;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>color: #333;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p1"><span class="Apple-converted-space">        </span>h1 {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>font-size: 2.5rem;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>margin-bottom: 10px;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>text-shadow: 2px 2px 4px rgba(0,0,0,0.2);</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p1"><span class="Apple-converted-space">        </span>p {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>font-size: 1.2rem;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>margin-bottom: 20px;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p1"><span class="Apple-converted-space">        </span>#container {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>position: relative;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>width: 320px;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>height: 200px;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>margin: 30px auto;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>border: 8px solid #3d2b1f;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>border-radius: 12px;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>box-shadow: 0 10px 30px rgba(0,0,0,0.4);</p>
+<p class="p1"><span class="Apple-converted-space">            </span>overflow: hidden;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>background: #fff;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p1"><span class="Apple-converted-space">        </span>#prizeLayer {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>position: absolute;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>top: 0;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>left: 0;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>width: 100%;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>height: 100%;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>display: flex;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>align-items: center;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>justify-content: center;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>background: linear-gradient(135deg, #ffd700, #ffaa00);</p>
+<p class="p1"><span class="Apple-converted-space">            </span>color: #3d2b1f;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>font-size: 28px;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>font-weight: bold;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>text-align: center;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>padding: 20px;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>box-sizing: border-box;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>line-height: 1.4;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>z-index: 1;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p1"><span class="Apple-converted-space">        </span>#scratchCanvas {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>position: absolute;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>top: 0;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>left: 0;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>z-index: 2;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>cursor: url('data:image/svg+xml;utf8,&lt;svg xmlns=%27http://www.w3.org/2000/svg%27 width=%2720%27 height=%2720%27&gt;&lt;circle cx=%2710%27 cy=%2710%27 r=%278%27 fill=%27%23fff%27/&gt;&lt;/svg&gt;') 10 10, crosshair;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p1"><span class="Apple-converted-space">        </span>button {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>background: #3d2b1f;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>color: white;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>border: none;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>padding: 15px 30px;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>font-size: 1.3rem;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>border-radius: 50px;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>cursor: pointer;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>box-shadow: 0 5px 15px rgba(0,0,0,0.3);</p>
+<p class="p1"><span class="Apple-converted-space">            </span>transition: all 0.3s;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p1"><span class="Apple-converted-space">        </span>button:hover {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>transform: scale(1.05);</p>
+<p class="p1"><span class="Apple-converted-space">            </span>background: #5c4033;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.info {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>font-size: 1rem;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>color: #666;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>margin-top: 10px;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/style&gt;</p>
+<p class="p1">&lt;/head&gt;</p>
+<p class="p1">&lt;body&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;h1&gt;🎟️ 스크래치 복권 🎟️&lt;/h1&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;p&gt;손가락이나 마우스로 긁어보세요!&lt;br&gt;당첨이 바로 드러납니다 🔥&lt;/p&gt;</p>
+<p class="p2"><span class="Apple-converted-space">    </span></p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div id="container"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div id="prizeLayer"&gt;당첨 내용이 여기에 나타나요!&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;canvas id="scratchCanvas" width="320" height="200"&gt;&lt;/canvas&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/div&gt;</p>
+<p class="p2"><span class="Apple-converted-space">    </span></p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;button onclick="newTicket()"&gt;🎲 새 복권 만들기&lt;/button&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;p class="info"&gt;모바일·PC 모두 지원 / 매번 랜덤 당첨&lt;/p&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;script&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>const canvas = document.getElementById('scratchCanvas');</p>
+<p class="p1"><span class="Apple-converted-space">        </span>const ctx = canvas.getContext('2d');</p>
+<p class="p1"><span class="Apple-converted-space">        </span>const prizeLayer = document.getElementById('prizeLayer');</p>
+<p class="p2"><span class="Apple-converted-space">        </span></p>
+<p class="p1"><span class="Apple-converted-space">        </span>let isScratching = false;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>let lastX = 0;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>let lastY = 0;</p>
+<p class="p2"><span class="Apple-converted-space">        </span></p>
+<p class="p1"><span class="Apple-converted-space">        </span>const prizes = [</p>
+<p class="p1"><span class="Apple-converted-space">            </span>"꽝 😢&lt;br&gt;&lt;small&gt;다음 기회에!&lt;/small&gt;",</p>
+<p class="p1"><span class="Apple-converted-space">            </span>"1등 당첨! 💰&lt;br&gt;&lt;span style='font-size:22px'&gt;10,000원&lt;/span&gt;",</p>
+<p class="p1"><span class="Apple-converted-space">            </span>"2등 당첨! 🎉&lt;br&gt;&lt;span style='font-size:22px'&gt;5,000원&lt;/span&gt;",</p>
+<p class="p1"><span class="Apple-converted-space">            </span>"커피 쿠폰 ☕&lt;br&gt;&lt;span style='font-size:22px'&gt;스타벅스&lt;/span&gt;",</p>
+<p class="p1"><span class="Apple-converted-space">            </span>"아이스크림 🍦&lt;br&gt;&lt;span style='font-size:22px'&gt;빙그레&lt;/span&gt;",</p>
+<p class="p1"><span class="Apple-converted-space">            </span>"3등 당첨! 💵&lt;br&gt;&lt;span style='font-size:22px'&gt;1,000원&lt;/span&gt;",</p>
+<p class="p1"><span class="Apple-converted-space">            </span>"대박! 🔥&lt;br&gt;&lt;span style='font-size:22px'&gt;50,000원&lt;/span&gt;",</p>
+<p class="p1"><span class="Apple-converted-space">            </span>"꽝 😢&lt;br&gt;&lt;small&gt;아쉽지만 다음에!&lt;/small&gt;"</p>
+<p class="p1"><span class="Apple-converted-space">        </span>];</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>function getPosition(e) {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>const rect = canvas.getBoundingClientRect();</p>
+<p class="p1"><span class="Apple-converted-space">            </span>let clientX = e.touches ? e.touches[0].clientX : e.clientX;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>let clientY = e.touches ? e.touches[0].clientY : e.clientY;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>return {</p>
+<p class="p1"><span class="Apple-converted-space">                </span>x: clientX - rect.left,</p>
+<p class="p1"><span class="Apple-converted-space">                </span>y: clientY - rect.top</p>
+<p class="p1"><span class="Apple-converted-space">            </span>};</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>function startScratch(e) {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>e.preventDefault();</p>
+<p class="p1"><span class="Apple-converted-space">            </span>isScratching = true;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>const pos = getPosition(e);</p>
+<p class="p1"><span class="Apple-converted-space">            </span>lastX = pos.x;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>lastY = pos.y;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>function doScratch(e) {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>if (!isScratching) return;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>e.preventDefault();</p>
+<p class="p1"><span class="Apple-converted-space">            </span>const pos = getPosition(e);</p>
+<p class="p1"><span class="Apple-converted-space">            </span>const x = pos.x;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>const y = pos.y;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">            </span>ctx.globalCompositeOperation = 'destination-out';</p>
+<p class="p1"><span class="Apple-converted-space">            </span>ctx.lineWidth = 28;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>ctx.lineCap = 'round';</p>
+<p class="p1"><span class="Apple-converted-space">            </span>ctx.lineJoin = 'round';</p>
+<p class="p1"><span class="Apple-converted-space">            </span>ctx.shadowBlur = 8;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>ctx.shadowColor = '#000';</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">            </span>ctx.beginPath();</p>
+<p class="p1"><span class="Apple-converted-space">            </span>ctx.moveTo(lastX, lastY);</p>
+<p class="p1"><span class="Apple-converted-space">            </span>ctx.lineTo(x, y);</p>
+<p class="p1"><span class="Apple-converted-space">            </span>ctx.stroke();</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">            </span>lastX = x;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>lastY = y;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>function stopScratch() {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>isScratching = false;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>function initScratchLayer() {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>ctx.clearRect(0, 0, canvas.width, canvas.height);</p>
+<p class="p1"><span class="Apple-converted-space">            </span>ctx.fillStyle = '#aaaaaa';</p>
+<p class="p1"><span class="Apple-converted-space">            </span>ctx.fillRect(0, 0, canvas.width, canvas.height);</p>
+<p class="p2"><span class="Apple-converted-space">            </span></p>
+<p class="p1"><span class="Apple-converted-space">            </span>// 스크래치 카드 느낌의 텍스처</p>
+<p class="p1"><span class="Apple-converted-space">            </span>ctx.fillStyle = 'rgba(255,255,255,0.15)';</p>
+<p class="p1"><span class="Apple-converted-space">            </span>for (let i = 0; i &lt; 30; i++) {</p>
+<p class="p1"><span class="Apple-converted-space">                </span>ctx.fillRect(Math.random()*320, Math.random()*200, 40, 2);</p>
+<p class="p1"><span class="Apple-converted-space">            </span>}</p>
+<p class="p2"><span class="Apple-converted-space">            </span></p>
+<p class="p1"><span class="Apple-converted-space">            </span>ctx.fillStyle = '#555';</p>
+<p class="p1"><span class="Apple-converted-space">            </span>ctx.font = 'bold 18px sans-serif';</p>
+<p class="p1"><span class="Apple-converted-space">            </span>ctx.textAlign = 'center';</p>
+<p class="p1"><span class="Apple-converted-space">            </span>ctx.fillText('여기를 긁어주세요 👇', 160, 105);</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>function newTicket() {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>const randomPrize = prizes[Math.floor(Math.random() * prizes.length)];</p>
+<p class="p1"><span class="Apple-converted-space">            </span>prizeLayer.innerHTML = randomPrize;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>initScratchLayer();</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>// 이벤트 등록</p>
+<p class="p1"><span class="Apple-converted-space">        </span>function addListeners() {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>canvas.addEventListener('mousedown', startScratch);</p>
+<p class="p1"><span class="Apple-converted-space">            </span>canvas.addEventListener('mousemove', doScratch);</p>
+<p class="p1"><span class="Apple-converted-space">            </span>canvas.addEventListener('mouseup', stopScratch);</p>
+<p class="p1"><span class="Apple-converted-space">            </span>canvas.addEventListener('mouseleave', stopScratch);</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">            </span>canvas.addEventListener('touchstart', startScratch);</p>
+<p class="p1"><span class="Apple-converted-space">            </span>canvas.addEventListener('touchmove', doScratch);</p>
+<p class="p1"><span class="Apple-converted-space">            </span>canvas.addEventListener('touchend', stopScratch);</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>// 페이지 로드 시 첫 복권 생성</p>
+<p class="p1"><span class="Apple-converted-space">        </span>window.onload = () =&gt; {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>addListeners();</p>
+<p class="p1"><span class="Apple-converted-space">            </span>newTicket();</p>
+<p class="p1"><span class="Apple-converted-space">        </span>};</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/script&gt;</p>
+<p class="p1">&lt;/body&gt;</p>
+<p class="p1">&lt;/html&gt;</p>
+</body>
+</html>
